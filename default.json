@@ -9,6 +9,12 @@
 	"platformAutomerge": true,
 	"prHourlyLimit": 4,
 	"prConcurrentLimit": 10,
+	"lockFileMaintenance": {
+		"description": "Weekly lockfile refresh for transitive security fixes. Monday early morning, after the weekend updates, so the two never overlap",
+		"enabled": true,
+		"automerge": true,
+		"schedule": ["* 0-4 * * 1"]
+	},
 	"packageRules": [
 		{
 			"description": "Hold major updates for manual review",
