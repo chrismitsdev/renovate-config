@@ -13,7 +13,8 @@
 		"description": "Weekly lockfile refresh for transitive security fixes. Monday early morning, after the weekend updates, so the two never overlap",
 		"enabled": true,
 		"automerge": true,
-		"schedule": ["* 0-4 * * 1"]
+		"schedule": ["* 0-4 * * 1"],
+		"minimumReleaseAge": null
 	},
 	"packageRules": [
 		{
