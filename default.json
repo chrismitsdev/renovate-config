@@ -10,10 +10,10 @@
 	"prHourlyLimit": 4,
 	"prConcurrentLimit": 10,
 	"lockFileMaintenance": {
-		"description": "Weekly lockfile refresh for transitive security fixes. Monday early morning, after the weekend updates, so the two never overlap",
+		"description": "Weekly lockfile refresh for transitive security fixes. Any time on Monday, since Renovate can skip a repo for hours and miss a short window. After the weekend updates, so the two never overlap",
 		"enabled": true,
 		"automerge": true,
-		"schedule": ["* 0-4 * * 1"],
+		"schedule": ["* * * * 1"],
 		"minimumReleaseAge": null
 	},
 	"packageRules": [
